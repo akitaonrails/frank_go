@@ -114,12 +114,12 @@
     "fix-path": "<6.0.0",
     "iconv-lite": "^0.7.2",
     "jschardet": "^4.1.0",
-    "natsort": "^2.1.0",
+    "natsort": "^2.1.1",
     "pikaday": "^1.8.0",
     "preact": "^11.3.0",
     "react-markdown": "^10.1.0",
     "remark-breaks": "^4.0.0",
-    "rimraf": "^6.1.6",
+    "rimraf": "^6.1.7",
     "uuid": "^14.0.3",
     "winston": "^3.2.1"
   },
@@ -137,8 +137,8 @@
     "onchange": "^7.1.0",
     "prettier": "3.10.3",
     "tmp": "^0.2.7",
-    "tsx": "^4.23.16",
-    "webpack": "^5.114.2",
+    "tsx": "^4.23.18",
+    "webpack": "^5.114.5",
     "webpack-cli": "^7.3.3"
   },
   "scripts": {
