@@ -112,7 +112,7 @@
     "classnames": "^2.2.6",
     "dolm": "^0.7.3-beta",
     "fix-path": "<6.0.0",
-    "iconv-lite": "^0.7.2",
+    "iconv-lite": "^1.1.0",
     "jschardet": "^4.1.0",
     "natsort": "^2.1.1",
     "pikaday": "^1.8.0",
